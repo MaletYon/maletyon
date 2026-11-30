@@ -6,16 +6,6 @@ Chaque cours est un traité complet, rédigé en LaTeX, avec ses présentations 
 
 Contact : [maletyon@proton.me](mailto:maletyon@proton.me)
 
-## <img src="logos/maletyon_logo.jpeg" alt="Logo MaletYon" height="40" align="absmiddle"> Mes cas pratiques
-
-Tous les cours travaillent sur les mêmes organisations fictives : LiZbiZ, la BANQUE SANAGA, l'ANPP, NYANGA CRÉDIT, NOUN PAY, le CENTRE MÉDICAL MBOLO, KRIBILOG et quelques autres. Une entreprise attaquée dans le cours de sécurité est auditée dans le cours d'audit, reconstruite dans le cours de gestion des risques, puis testée dans le cours de hacking éthique. Ce recueil présente chacune en détail : fiche d'identité, personnes, chronologie, puis les cours et les chapitres où elle apparaît, avec ce que le cas y enseigne.
-
-Tout y est fictif et conçu à des fins pédagogiques. Toute ressemblance avec des personnes, des faits ou des entreprises réels serait purement fortuite.
-
-| Recueil | Contenu | Cours couverts | Dossier | Livre |
-|---|---|---|---|---|
-| Mes cas pratiques | 12 organisations, 4 cabinets, 15 prestataires et partenaires, 11 affaires d'investigation | Les 16 cours | [cas-pratiques](https://github.com/maletyon/maletyon/tree/main/cas-pratiques) | [PDF](https://github.com/maletyon/maletyon/blob/main/cas-pratiques/Mes_cas_pratiques.pdf) · [télécharger](https://github.com/maletyon/maletyon/raw/main/cas-pratiques/Mes_cas_pratiques.pdf) |
-
 ## <img src="https://img.shields.io/badge/FORMATION-INITIALE-012F6B?style=for-the-badge" alt="Formation initiale" align="absmiddle"> Formation initiale
 
 Les cours dispensés dans les universités et les grandes écoles, dans le cadre de diplômes académiques (cycle d'ingénieur, masters). Chaque cours a son dépôt, son livre en PDF et sa salle de classe NDAP SUKULU. La colonne **Plateforme** ouvre directement la page de connexion.
@@ -96,13 +86,25 @@ Formation continue des responsables fédéraux, du club au Bureau exécutif, en 
 
 ---
 
-## Parcours conseillés
+## <img src="https://img.shields.io/badge/OUTILS_%26-RESSOURCES-2E7D32?style=for-the-badge" alt="Outils et ressources" align="absmiddle"> Outils & ressources
+
+### <img src="logos/maletyon_logo.jpeg" alt="Logo MaletYon" height="40" align="absmiddle"> Mes cas pratiques
+
+Tous les cours travaillent sur les mêmes organisations fictives : LiZbiZ, la BANQUE SANAGA, l'ANPP, NYANGA CRÉDIT, NOUN PAY, le CENTRE MÉDICAL MBOLO, KRIBILOG et quelques autres. Une entreprise attaquée dans le cours de sécurité est auditée dans le cours d'audit, reconstruite dans le cours de gestion des risques, puis testée dans le cours de hacking éthique. Ce recueil présente chacune en détail : fiche d'identité, personnes, chronologie, puis les cours et les chapitres où elle apparaît, avec ce que le cas y enseigne.
+
+Tout y est fictif et conçu à des fins pédagogiques. Toute ressemblance avec des personnes, des faits ou des entreprises réels serait purement fortuite.
+
+| Recueil | Contenu | Cours couverts | Dossier | Livre |
+|---|---|---|---|---|
+| Mes cas pratiques | 12 organisations, 4 cabinets, 15 prestataires et partenaires, 11 affaires d'investigation | Les 16 cours | [cas-pratiques](https://github.com/maletyon/maletyon/tree/main/cas-pratiques) | [PDF](https://github.com/maletyon/maletyon/blob/main/cas-pratiques/Mes_cas_pratiques.pdf) · [télécharger](https://github.com/maletyon/maletyon/raw/main/cas-pratiques/Mes_cas_pratiques.pdf) |
+
+### Parcours conseillés
 
 - **Audit et contrôle** : [SIF](https://github.com/maletyon/cours-sif), puis [ASI](https://github.com/maletyon/cours-asi), ou leurs versions de master [ACSI](https://github.com/maletyon/cours-acsi) et [CASI](https://github.com/maletyon/cours-casi) ; gouvernance avec [GCI](https://github.com/maletyon/cours-gci), stratégie numérique et schéma directeur avec [SNSD](https://github.com/maletyon/cours-snsd) ; normes et risques avec [NRAC](https://github.com/maletyon/cours-nrac) et [ARGC](https://github.com/maletyon/cours-argc) ; protection des données et conformité à la loi n° 2024/017 avec [APDC](https://github.com/maletyon/cours-apdc).
 - **Investigation numérique** : [IIN](https://github.com/maletyon/cours-iin), puis [INA](https://github.com/maletyon/cours-ina) ; au master, [FORN](https://github.com/maletyon/cours-forn), [SAFI](https://github.com/maletyon/cours-safi) et [FAV](https://github.com/maletyon/cours-fav).
 - **Sécurité offensive et défensive** : [SIF](https://github.com/maletyon/cours-sif), [HE2](https://github.com/maletyon/cours-he2), [SGSI](https://github.com/maletyon/cours-sgsi) ; l'analyse et la gestion des vulnérabilités avec [FAV](https://github.com/maletyon/cours-fav).
 
-## Architecture d'un dépôt de cours
+### Architecture d'un dépôt de cours
 
 Tous les dépôts `cours-<sigle>` ont la même structure :
 
@@ -133,17 +135,17 @@ cours-<sigle>/
 └── correction/README.md    comment obtenir le livret des corrigés
 ```
 
-## Les corrigés
+### Les corrigés
 
 Les livrets de correction (corrigés des exercices et des fiches) sont réservés aux enseignants et aux étudiants qui ont rendu leur travail. Ils ne sont pas publics. Pour les obtenir, écrivez à [maletyon@proton.me](mailto:maletyon@proton.me) en précisant votre nom, votre établissement et l'usage prévu.
 
-## NDAP SUKULU, la salle de classe compagnon
+### NDAP SUKULU, la salle de classe compagnon
 
-### Le principe
+#### Le principe
 
 *Ndap sukulu* signifie « la salle de classe » en bassa. NDAP SUKULU est l'environnement d'évaluation des cours : une fiche de 20 questions tirées d'une banque de 100 par chapitre, et des laboratoires sur pièces, minutés et en nombre de tentatives limité. Chaque cours a son module autonome, utilisable en ligne, sur ordinateur sans Internet ou sur téléphone, dans le dossier `ndap-sukulu/` de son dépôt. Modules en ligne : [IIN](https://github.com/maletyon/cours-iin/tree/main/ndap-sukulu), [GCI](https://github.com/maletyon/cours-gci/tree/main/ndap-sukulu), [CASI](https://github.com/maletyon/cours-casi/tree/main/ndap-sukulu), [ACSI](https://github.com/maletyon/cours-acsi/tree/main/ndap-sukulu), [FAV](https://github.com/maletyon/cours-fav/tree/main/ndap-sukulu), [APDC](https://github.com/maletyon/cours-apdc/tree/main/ndap-sukulu), [NRAC](https://github.com/maletyon/cours-nrac/tree/main/ndap-sukulu), [ARGC](https://github.com/maletyon/cours-argc/tree/main/ndap-sukulu), [ASI](https://github.com/maletyon/cours-asi/tree/main/ndap-sukulu), [SIF](https://github.com/maletyon/cours-sif/tree/main/ndap-sukulu), [INA](https://github.com/maletyon/cours-ina/tree/main/ndap-sukulu), [HE2](https://github.com/maletyon/cours-he2/tree/main/ndap-sukulu), [FORN](https://github.com/maletyon/cours-forn/tree/main/ndap-sukulu), [SGSI](https://github.com/maletyon/cours-sgsi/tree/main/ndap-sukulu), [SAFI](https://github.com/maletyon/cours-safi/tree/main/ndap-sukulu), [SNSD](https://github.com/maletyon/cours-snsd/tree/main/ndap-sukulu). Les fiches de chaque chapitre restent fournies au format texte dans le dossier `fiches/` de chaque dépôt.
 
-### Essayer avec le compte de démonstration
+#### Essayer avec le compte de démonstration
 
 Chaque module NDAP SUKULU est protégé par les comptes des étudiants inscrits de l'année. Pour permettre à chacun de l'essayer, un compte de démonstration unique est ouvert dans tous les cours, à l'exception des formations OPJ-APJ, RESUC et FECAKARATE, réservées à leurs inscrits :
 
@@ -151,23 +153,27 @@ Chaque module NDAP SUKULU est protégé par les comptes des étudiants inscrits 
 |---|---|---|
 | `ETU001` | `eTU001` | ETUDIANT DEMO |
 
-Ce compte donne accès aux fiches et aux labs de chaque cours, avec des tentatives illimitées. Les essais restent dans le navigateur de la personne qui l'utilise : ils ne sont jamais transmis à l'enseignant et n'entrent dans aucune statistique de la salle de classe. Le compte ne donne accès ni aux corrigés ni à l'espace enseignant.
+Ce compte donne accès aux fiches et aux labs de chaque cours. Dans les cours passés au nouveau règlement (GCI, IIN et NRAC depuis le 30 novembre 2026), il ne note que la fiche du prologue : les chapitres et les examens de partie sont réservés aux étudiants inscrits. Les essais restent dans le navigateur de la personne qui l'utilise : ils ne sont jamais transmis à l'enseignant et n'entrent dans aucune statistique de la salle de classe. Le compte ne donne accès ni aux corrigés ni à l'espace enseignant.
 
 Pour rejoindre la salle de classe d'un cours, utilisez le bouton « Demander mon inscription » du module : il prépare un courriel à l'adresse maletyon@proton.me, à compléter par votre nom, votre établissement et votre matricule.
 
-## Recherche
+### Recherche
 
 La méthode des cours d'audit et d'investigation s'appuie sur le programme de recherche de l'**auditologie**, science appliquée de la réduction de l'incertitude dans l'audit des systèmes d'information : [*Vers l'auditologie*](https://hal.science/hal-05701007) (prépublication, HAL) et l'instrument de réponse OUI / NON / NEK ([hal-05701270](https://hal.science/hal-05701270)). Le cours FAV transpose cet instrument à l'enquête numérique : chaque conclusion y est cotée, et l'incertitude d'une enquête se mesure par μ, U et H.
 
-## Logos
+---
+
+## <img src="https://img.shields.io/badge/MENTIONS-L%C3%89GALES-5B6770?style=for-the-badge" alt="Mentions légales" align="absmiddle"> Mentions légales
+
+### Logos
 
 Les logos et emblèmes affichés sur cette page sont ceux de l'École Nationale Supérieure Polytechnique de Yaoundé, de la Chaire UNESCO ACCES-TIC, du Programme Supérieur de Spécialisation en Finances Publiques, de l'Université de Garoua et de l'IAI-Cameroun, ainsi que les armoiries de la République du Cameroun et le logo de la Banque mondiale. Ils sont et demeurent la propriété protégée de ces institutions. Ils figurent ici pour indiquer le cadre de chaque cours. Leur présence ne vaut ni approbation des contenus ni licence d'utilisation. Toute reproduction en dehors de cette page requiert l'autorisation de l'institution concernée. Le logo MaletYon appartient à l'auteur.
 
-## Licence
+### Licence
 
 Contenu pédagogique sous licence [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) ; code sous licence MIT. Les normes sous licence (ISO, ISO/IEC, COBIT…) citées dans les cours ne sont jamais fournies. Les ateliers RESUC et la formation de la FECAKARATE ne sont pas couverts par cette licence.
 
-## Déclaration d’utilisation de l’intelligence artificielle
+### Déclaration d’utilisation de l’intelligence artificielle
 
 La préparation de ces cours a fait appel à un outil d’intelligence artificielle générative, Opus 5 de Claude (Anthropic), utilisé au moyen de Claude Code en 2025 et 2026. L’outil a servi comme ASSISTANT à la mise en forme LaTeX, à la recherche et à la validation des références, à la standardisation et à l’harmonisation de toutes les diapositives sous un modèle unique, à la validation des questions d’évaluation, et a fourni une aide précieuse dans le développement du code de la plateforme NDAP SUKULU.
 
