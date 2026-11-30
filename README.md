@@ -6,7 +6,7 @@ Chaque cours est un traité complet, rédigé en LaTeX, avec ses présentations 
 
 Contact : [maletyon@proton.me](mailto:maletyon@proton.me)
 
-## <img src="https://img.shields.io/badge/FORMATION-INITIALE-012F6B?style=for-the-badge" alt="Formation initiale" align="absmiddle"> Formation initiale
+## <img src="https://img.shields.io/badge/FORMATION-INITIALE-012F6B?style=for-the-badge" alt="Formation initiale" align="absmiddle">
 
 Les cours dispensés dans les universités et les grandes écoles, dans le cadre de diplômes académiques (cycle d'ingénieur, masters). Chaque cours a son dépôt, son livre en PDF et sa salle de classe NDAP SUKULU. La colonne **Plateforme** ouvre directement la page de connexion.
 
@@ -56,7 +56,7 @@ Faculté des Sciences, Département de Mathématiques et Informatiques, Master P
 
 ---
 
-## <img src="https://img.shields.io/badge/FORMATION-CONTINUE-C28D10?style=for-the-badge" alt="Formation continue" align="absmiddle"> Formation continue
+## <img src="https://img.shields.io/badge/FORMATION-CONTINUE-C28D10?style=for-the-badge" alt="Formation continue" align="absmiddle">
 
 Les formations professionnelles destinées aux agents d'une administration ou d'une organisation. L'accès est réservé aux comptes remis par l'organisme. Les tentatives sont illimitées, la correction est immédiate, et chaque participant suit sa progression dans un tableau de bord, avec son relevé de notes et ses attestations. La colonne **Plateforme** ouvre directement la page de connexion.
 
@@ -86,7 +86,7 @@ Formation continue des responsables fédéraux, du club au Bureau exécutif, en 
 
 ---
 
-## <img src="https://img.shields.io/badge/OUTILS_%26-RESSOURCES-2E7D32?style=for-the-badge" alt="Outils et ressources" align="absmiddle"> Outils & ressources
+## <img src="https://img.shields.io/badge/OUTILS_%26-RESSOURCES-2E7D32?style=for-the-badge" alt="Outils et ressources" align="absmiddle">
 
 ### <img src="logos/maletyon_logo.jpeg" alt="Logo MaletYon" height="40" align="absmiddle"> Mes cas pratiques
 
@@ -163,7 +163,7 @@ La méthode des cours d'audit et d'investigation s'appuie sur le programme de re
 
 ---
 
-## <img src="https://img.shields.io/badge/MENTIONS-L%C3%89GALES-5B6770?style=for-the-badge" alt="Mentions légales" align="absmiddle"> Mentions légales
+## <img src="https://img.shields.io/badge/MENTIONS-L%C3%89GALES-5B6770?style=for-the-badge" alt="Mentions légales" align="absmiddle">
 
 ### Logos
 
