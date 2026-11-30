@@ -78,6 +78,14 @@ Ateliers de sensibilisation des utilisateurs du SIG-RESUC en cybersécurité et 
 |---|---|---|---|---|
 | Sécurité du SIG-RESUC et protection des données des ménages | RESUC | Utilisateurs du SIG-RESUC, parcours central ou régional | [ateliers-resuc](https://github.com/maletyon/ateliers-resuc) | Accès réservé |
 
+### <img src="logos/fecakarate_logo.png" alt="Logo de la FECAKARATE" height="48" align="absmiddle"> Fédération camerounaise de karaté (FECAKARATE)
+
+Formation continue des responsables fédéraux, du club au Bureau exécutif, en dix-sept modules. Chaque responsable repasse chaque trimestre les modules de sa fonction. Chaque rapport type de la Fédération est devenu un lab.
+
+| Formation | Sigle | Public | Dépôt | Livre |
+|---|---|---|---|---|
+| Formation continue des responsables fédéraux | FRF | Responsables fédéraux de tout niveau, un parcours par fonction | [formation-fecakarate](https://github.com/maletyon/formation-fecakarate) | Accès réservé |
+
 ## Parcours conseillés
 
 - **Audit et contrôle** : [SIF](https://github.com/maletyon/cours-sif), puis [ASI](https://github.com/maletyon/cours-asi), ou leurs versions de master [ACSI](https://github.com/maletyon/cours-acsi) et [CASI](https://github.com/maletyon/cours-casi) ; gouvernance avec [GCI](https://github.com/maletyon/cours-gci), stratégie numérique et schéma directeur avec [SNSD](https://github.com/maletyon/cours-snsd) ; normes et risques avec [NRAC](https://github.com/maletyon/cours-nrac) et [ARGC](https://github.com/maletyon/cours-argc) ; protection des données et conformité à la loi n° 2024/017 avec [APDC](https://github.com/maletyon/cours-apdc).
@@ -127,7 +135,7 @@ Les livrets de correction (corrigés des exercices et des fiches) sont réservé
 
 ### Essayer avec le compte de démonstration
 
-Chaque module NDAP SUKULU est protégé par les comptes des étudiants inscrits de l'année. Pour permettre à chacun de l'essayer, un compte de démonstration unique est ouvert dans tous les cours, à l'exception des formations OPJ-APJ et RESUC, réservées à leurs inscrits :
+Chaque module NDAP SUKULU est protégé par les comptes des étudiants inscrits de l'année. Pour permettre à chacun de l'essayer, un compte de démonstration unique est ouvert dans tous les cours, à l'exception des formations OPJ-APJ, RESUC et FECAKARATE, réservées à leurs inscrits :
 
 | Matricule | Mot de passe | Nom affiché |
 |---|---|---|
@@ -147,7 +155,7 @@ Les logos et emblèmes affichés sur cette page sont ceux de l'École Nationale 
 
 ## Licence
 
-Contenu pédagogique sous licence [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) ; code sous licence MIT. Les normes sous licence (ISO, ISO/IEC, COBIT…) citées dans les cours ne sont jamais fournies. Les ateliers RESUC ne sont pas couverts par cette licence.
+Contenu pédagogique sous licence [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) ; code sous licence MIT. Les normes sous licence (ISO, ISO/IEC, COBIT…) citées dans les cours ne sont jamais fournies. Les ateliers RESUC et la formation de la FECAKARATE ne sont pas couverts par cette licence.
 
 ## Déclaration d’utilisation de l’intelligence artificielle
 
