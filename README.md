@@ -16,75 +16,85 @@ Tout y est fictif et conçu à des fins pédagogiques. Toute ressemblance avec d
 |---|---|---|---|---|
 | Mes cas pratiques | 12 organisations, 4 cabinets, 15 prestataires et partenaires, 11 affaires d'investigation | Les 16 cours | [cas-pratiques](https://github.com/maletyon/maletyon/tree/main/cas-pratiques) | [PDF](https://github.com/maletyon/maletyon/blob/main/cas-pratiques/Mes_cas_pratiques.pdf) · [télécharger](https://github.com/maletyon/maletyon/raw/main/cas-pratiques/Mes_cas_pratiques.pdf) |
 
-## Les cours
+## <img src="https://img.shields.io/badge/FORMATION-INITIALE-012F6B?style=for-the-badge" alt="Formation initiale" align="absmiddle"> Formation initiale
+
+Les cours dispensés dans les universités et les grandes écoles, dans le cadre de diplômes académiques (cycle d'ingénieur, masters). Chaque cours a son dépôt, son livre en PDF et sa salle de classe NDAP SUKULU. La colonne **Plateforme** ouvre directement la page de connexion.
 
 ### <a href="https://polytechnique.cm/"><img src="logos/enspy_logo.png" alt="Logo de l'ENSP de Yaoundé" height="48" align="absmiddle"></a> École Nationale Supérieure Polytechnique de l'Université de Yaoundé I
 
 Département de Génie Informatique, 60 heures par cours (30 séances de 2 heures).
 
-| Cours | UE | Niveau | Dépôt | Livre |
-|---|---|---|---|---|
-| Sécurité Informatique (SIF) | SEC3266 | HN3 | [cours-sif](https://github.com/maletyon/cours-sif) | [PDF](https://github.com/maletyon/cours-sif/blob/main/SIF_main.pdf) |
-| Audit des Systèmes d'Information (ASI) | INF3226 | HN3 | [cours-asi](https://github.com/maletyon/cours-asi) | [PDF](https://github.com/maletyon/cours-asi/blob/main/ASI_main.pdf) |
-| Analyse des Risques et Gestion de Crise (ARGC) | GES4062 | HN4 | [cours-argc](https://github.com/maletyon/cours-argc) | [PDF](https://github.com/maletyon/cours-argc/blob/main/ARGC_main.pdf) |
-| Introduction à l'Investigation Numérique (IIN) | SEC4031 | HN4 | [cours-iin](https://github.com/maletyon/cours-iin) | [PDF](https://github.com/maletyon/cours-iin/blob/main/IIN_main.pdf) |
-| Investigation Numérique Avancée (INA) | SEC4052 | HN4 | [cours-ina](https://github.com/maletyon/cours-ina) | [PDF](https://github.com/maletyon/cours-ina/blob/main/INA_main.pdf) |
-| Hacking Éthique II (HE2) | SEC4062 | HN4 | [cours-he2](https://github.com/maletyon/cours-he2) | [PDF](https://github.com/maletyon/cours-he2/blob/main/HE2_main.pdf) |
+| Cours | UE | Niveau | Dépôt | Livre | Plateforme |
+|---|---|---|---|---|---|
+| Sécurité Informatique (SIF) | SEC3266 | HN3 | [cours-sif](https://github.com/maletyon/cours-sif) | [PDF](https://github.com/maletyon/cours-sif/blob/main/SIF_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-sif/main/ndap-sukulu/) |
+| Audit des Systèmes d'Information (ASI) | INF3226 | HN3 | [cours-asi](https://github.com/maletyon/cours-asi) | [PDF](https://github.com/maletyon/cours-asi/blob/main/ASI_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-asi/main/ndap-sukulu/) |
+| Analyse des Risques et Gestion de Crise (ARGC) | GES4062 | HN4 | [cours-argc](https://github.com/maletyon/cours-argc) | [PDF](https://github.com/maletyon/cours-argc/blob/main/ARGC_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-argc/main/ndap-sukulu/) |
+| Introduction à l'Investigation Numérique (IIN) | SEC4031 | HN4 | [cours-iin](https://github.com/maletyon/cours-iin) | [PDF](https://github.com/maletyon/cours-iin/blob/main/IIN_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-iin/main/ndap-sukulu/) |
+| Investigation Numérique Avancée (INA) | SEC4052 | HN4 | [cours-ina](https://github.com/maletyon/cours-ina) | [PDF](https://github.com/maletyon/cours-ina/blob/main/INA_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-ina/main/ndap-sukulu/) |
+| Hacking Éthique II (HE2) | SEC4062 | HN4 | [cours-he2](https://github.com/maletyon/cours-he2) | [PDF](https://github.com/maletyon/cours-he2/blob/main/HE2_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-he2/main/ndap-sukulu/) |
 
 ### <a href="https://www.unescochaire-tic.org/"><img src="logos/unesco_logo.png" alt="Logo de la Chaire UNESCO ACCES-TIC" height="48" align="absmiddle"></a> Chaire UNESCO d'Afrique Centrale ACCES-TIC
 
 Masters professionnels sous la tutelle académique de l'ENSP de Yaoundé, 30 heures par cours.
 
-| Cours | UE | Master | Dépôt | Livre |
-|---|---|---|---|---|
-| IT Governance, COBIT et ITIL (GCI) | MSN-2S3-MSI03 | Management des Systèmes d'Information | [cours-gci](https://github.com/maletyon/cours-gci) | [PDF](https://github.com/maletyon/cours-gci/blob/main/GCI_main.pdf) |
-| Audit et Contrôle Interne des SI (ACSI) | MSN-2S3-MSI05 | Management des Systèmes d'Information | [cours-acsi](https://github.com/maletyon/cours-acsi) | [PDF](https://github.com/maletyon/cours-acsi/blob/main/ACSI_main.pdf) |
-| Stratégie numérique et schéma directeur SI (SNSD) | MSN-2S4-MSI01 | Management des Systèmes d'Information | [cours-snsd](https://github.com/maletyon/cours-snsd) | [PDF](https://github.com/maletyon/cours-snsd/blob/main/SNSD_main.pdf) |
-| Forensics et Analyse de Vulnérabilités (FAV) | MSN-2S3-SEC07 | Sécurité des Systèmes Numériques | [cours-fav](https://github.com/maletyon/cours-fav) | [PDF](https://github.com/maletyon/cours-fav/blob/main/FAV_main.pdf) |
-| Normes, Gestion des Risques et Audit de Cybersécurité (NRAC) | MSN-2S3-SEC08 | Sécurité des Systèmes Numériques | [cours-nrac](https://github.com/maletyon/cours-nrac) | [PDF](https://github.com/maletyon/cours-nrac/blob/main/NRAC_main.pdf) |
-| Audit de Protection des Données et Conformité (APDC) | MSN-2S4-SEC02 | Sécurité des Systèmes Numériques | [cours-apdc](https://github.com/maletyon/cours-apdc) | [PDF](https://github.com/maletyon/cours-apdc/blob/main/APDC_main.pdf) |
+| Cours | UE | Master | Dépôt | Livre | Plateforme |
+|---|---|---|---|---|---|
+| IT Governance, COBIT et ITIL (GCI) | MSN-2S3-MSI03 | Management des Systèmes d'Information | [cours-gci](https://github.com/maletyon/cours-gci) | [PDF](https://github.com/maletyon/cours-gci/blob/main/GCI_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-gci/main/ndap-sukulu/) |
+| Audit et Contrôle Interne des SI (ACSI) | MSN-2S3-MSI05 | Management des Systèmes d'Information | [cours-acsi](https://github.com/maletyon/cours-acsi) | [PDF](https://github.com/maletyon/cours-acsi/blob/main/ACSI_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-acsi/main/ndap-sukulu/) |
+| Stratégie numérique et schéma directeur SI (SNSD) | MSN-2S4-MSI01 | Management des Systèmes d'Information | [cours-snsd](https://github.com/maletyon/cours-snsd) | [PDF](https://github.com/maletyon/cours-snsd/blob/main/SNSD_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-snsd/main/ndap-sukulu/) |
+| Forensics et Analyse de Vulnérabilités (FAV) | MSN-2S3-SEC07 | Sécurité des Systèmes Numériques | [cours-fav](https://github.com/maletyon/cours-fav) | [PDF](https://github.com/maletyon/cours-fav/blob/main/FAV_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-fav/main/ndap-sukulu/) |
+| Normes, Gestion des Risques et Audit de Cybersécurité (NRAC) | MSN-2S3-SEC08 | Sécurité des Systèmes Numériques | [cours-nrac](https://github.com/maletyon/cours-nrac) | [PDF](https://github.com/maletyon/cours-nrac/blob/main/NRAC_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-nrac/main/ndap-sukulu/) |
+| Audit de Protection des Données et Conformité (APDC) | MSN-2S4-SEC02 | Sécurité des Systèmes Numériques | [cours-apdc](https://github.com/maletyon/cours-apdc) | [PDF](https://github.com/maletyon/cours-apdc/blob/main/APDC_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-apdc/main/ndap-sukulu/) |
 
 ### <a href="https://pssfp.org/"><img src="logos/pssfp_logo.png" alt="Logo du PSSFP" height="48" align="absmiddle"></a> Programme Supérieur de Spécialisation en Finances Publiques, Université de Yaoundé II
 
 Master professionnel en finances publiques, spécialité Audit et Contrôle, 8 journées de 4 heures.
 
-| Cours | UE | Public | Dépôt | Livre |
-|---|---|---|---|---|
-| Contrôle et Audit des Systèmes d'Information (CASI) | CAS3401 | Auditeurs des finances publiques | [cours-casi](https://github.com/maletyon/cours-casi) | [PDF](https://github.com/maletyon/cours-casi/blob/main/CASI_main.pdf) |
+| Cours | UE | Public | Dépôt | Livre | Plateforme |
+|---|---|---|---|---|---|
+| Contrôle et Audit des Systèmes d'Information (CASI) | CAS3401 | Auditeurs des finances publiques | [cours-casi](https://github.com/maletyon/cours-casi) | [PDF](https://github.com/maletyon/cours-casi/blob/main/CASI_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-casi/main/ndap-sukulu/) |
 
 ### <a href="https://univ-garoua.cm/faculte-des-sciences"><img src="logos/garoua_logo.png" alt="Logo de l'Université de Garoua" height="48" align="absmiddle"></a> Université de Garoua
 
 Faculté des Sciences, Département de Mathématiques et Informatiques, Master Professionnel en Sécurité des Systèmes Informatiques et des Données, 30 heures par cours.
 
-| Cours | UE | Dépôt | Livre |
-|---|---|---|---|
-| Supervision, Analyse Forensique et Gestion des Incidents (SAFI) | SIS589 | [cours-safi](https://github.com/maletyon/cours-safi) | [PDF](https://github.com/maletyon/cours-safi/blob/main/SAFI_main.pdf) |
-| Forensique Numérique (FORN) | LPI342 | [cours-forn](https://github.com/maletyon/cours-forn) | [PDF](https://github.com/maletyon/cours-forn/blob/main/FORN_main.pdf) |
-| Systèmes de Gestion de la Sécurité Informatique (SGSI) | SIS498 | [cours-sgsi](https://github.com/maletyon/cours-sgsi) | [PDF](https://github.com/maletyon/cours-sgsi/blob/main/SGSI_main.pdf) |
+| Cours | UE | Dépôt | Livre | Plateforme |
+|---|---|---|---|---|
+| Supervision, Analyse Forensique et Gestion des Incidents (SAFI) | SIS589 | [cours-safi](https://github.com/maletyon/cours-safi) | [PDF](https://github.com/maletyon/cours-safi/blob/main/SAFI_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-safi/main/ndap-sukulu/) |
+| Forensique Numérique (FORN) | LPI342 | [cours-forn](https://github.com/maletyon/cours-forn) | [PDF](https://github.com/maletyon/cours-forn/blob/main/FORN_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-forn/main/ndap-sukulu/) |
+| Systèmes de Gestion de la Sécurité Informatique (SGSI) | SIS498 | [cours-sgsi](https://github.com/maletyon/cours-sgsi) | [PDF](https://github.com/maletyon/cours-sgsi/blob/main/SGSI_main.pdf) | [Se connecter](https://raw.githack.com/MaletYon/cours-sgsi/main/ndap-sukulu/) |
+
+---
+
+## <img src="https://img.shields.io/badge/FORMATION-CONTINUE-C28D10?style=for-the-badge" alt="Formation continue" align="absmiddle"> Formation continue
+
+Les formations professionnelles destinées aux agents d'une administration ou d'une organisation. L'accès est réservé aux comptes remis par l'organisme. Les tentatives sont illimitées, la correction est immédiate, et chaque participant suit sa progression dans un tableau de bord, avec son relevé de notes et ses attestations. La colonne **Plateforme** ouvre directement la page de connexion.
 
 ### <img src="logos/iai_logo.png" alt="Logo de l'IAI-Cameroun" height="48" align="absmiddle"> Institut Africain d'Informatique, Représentation du Cameroun (IAI-Cameroun)
 
 Formation des OPJ & APJ en investigation numérique et lutte contre la cybercriminalité, 280 heures (40 journées de 7 heures).
 
-| Formation | Sigle | Public | Dépôt | Livre |
+| Formation | Sigle | Public | Dépôt | Plateforme |
 |---|---|---|---|---|
-| Investigation Numérique & Lutte contre la Cybercriminalité | OPJ-APJ | Officiers et agents de police judiciaire | [cours-opj-apj](https://github.com/maletyon/cours-opj-apj) | Accès réservé |
+| Investigation Numérique & Lutte contre la Cybercriminalité | OPJ-APJ | Officiers et agents de police judiciaire | [cours-opj-apj](https://github.com/maletyon/cours-opj-apj) | [Se connecter](https://raw.githack.com/MaletYon/cours-opj-apj/main/ndap-sukulu/), accès réservé |
 
 ### <img src="logos/armoiries_logo.jpg" alt="Armoiries de la République du Cameroun" height="48" align="absmiddle"> <img src="logos/banque_mondiale_logo.png" alt="Logo de la Banque mondiale" height="48" align="absmiddle"> Registre social unifié du Cameroun (RESUC)
 
 Ateliers de sensibilisation des utilisateurs du SIG-RESUC en cybersécurité et protection des données personnelles, deux journées par atelier.
 
-| Formation | Sigle | Public | Dépôt | Livre |
+| Formation | Sigle | Public | Dépôt | Plateforme |
 |---|---|---|---|---|
-| Sécurité du SIG-RESUC et protection des données des ménages | RESUC | Utilisateurs du SIG-RESUC, parcours central ou régional | [ateliers-resuc](https://github.com/maletyon/ateliers-resuc) | Accès réservé |
+| Sécurité du SIG-RESUC et protection des données des ménages | RESUC | Utilisateurs du SIG-RESUC, parcours central ou régional | [ateliers-resuc](https://github.com/maletyon/ateliers-resuc) | [Se connecter](https://raw.githack.com/MaletYon/ateliers-resuc/main/ndap-sukulu/), accès réservé |
 
 ### <img src="logos/fecakarate_logo.png" alt="Logo de la FECAKARATE" height="48" align="absmiddle"> Fédération camerounaise de karaté (FECAKARATE)
 
 Formation continue des responsables fédéraux, du club au Bureau exécutif, en dix-sept modules. Chaque responsable repasse chaque trimestre les modules de sa fonction. Chaque rapport type de la Fédération est devenu un lab.
 
-| Formation | Sigle | Public | Dépôt | Livre |
+| Formation | Sigle | Public | Dépôt | Plateforme |
 |---|---|---|---|---|
-| Formation continue des responsables fédéraux | FRF | Responsables fédéraux de tout niveau, un parcours par fonction | [formation-fecakarate](https://github.com/maletyon/formation-fecakarate) | Accès réservé |
+| Formation continue des responsables fédéraux | FRF | Responsables fédéraux de tout niveau, un parcours par fonction | [formation-fecakarate](https://github.com/maletyon/formation-fecakarate) | [Se connecter](https://raw.githack.com/MaletYon/formation-fecakarate/main/ndap-sukulu/), accès réservé |
+
+---
 
 ## Parcours conseillés
 
