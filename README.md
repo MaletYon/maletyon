@@ -68,7 +68,7 @@ Formation des OPJ & APJ en investigation numérique et lutte contre la cybercrim
 |---|---|---|---|---|
 | Investigation Numérique & Lutte contre la Cybercriminalité | OPJ-APJ | Officiers et agents de police judiciaire | [cours-opj-apj](https://github.com/maletyon/cours-opj-apj) | [Se connecter](https://raw.githack.com/MaletYon/cours-opj-apj/main/ndap-sukulu/), accès réservé |
 
-### <img src="logos/armoiries_logo.jpg" alt="Armoiries de la République du Cameroun" height="48" align="absmiddle"> <img src="logos/banque_mondiale_logo.png" alt="Logo de la Banque mondiale" height="48" align="absmiddle"> Registre social unifié du Cameroun (RESUC)
+### <img src="logos/minas_logo.png" alt="Logo du Ministère des Affaires sociales" height="48" align="absmiddle"> <img src="logos/pfsaie_logo.png" alt="Logo du Projet Filets sociaux adaptatifs et d'inclusion économique" height="48" align="absmiddle"> <img src="logos/resuc_logo.png" alt="Logo du Registre social unifié du Cameroun" height="48" align="absmiddle"> <img src="logos/banque_mondiale_logo.png" alt="Logo de la Banque mondiale" height="48" align="absmiddle"> Registre social unifié du Cameroun (RESUC)
 
 Ateliers de sensibilisation des utilisateurs du SIG-RESUC en cybersécurité et protection des données personnelles, deux journées par atelier.
 
@@ -167,7 +167,7 @@ La méthode des cours d'audit et d'investigation s'appuie sur le programme de re
 
 ### Logos
 
-Les logos et emblèmes affichés sur cette page sont ceux de l'École Nationale Supérieure Polytechnique de Yaoundé, de la Chaire UNESCO ACCES-TIC, du Programme Supérieur de Spécialisation en Finances Publiques, de l'Université de Garoua et de l'IAI-Cameroun, ainsi que les armoiries de la République du Cameroun et le logo de la Banque mondiale. Ils sont et demeurent la propriété protégée de ces institutions. Ils figurent ici pour indiquer le cadre de chaque cours. Leur présence ne vaut ni approbation des contenus ni licence d'utilisation. Toute reproduction en dehors de cette page requiert l'autorisation de l'institution concernée. Le logo MaletYon appartient à l'auteur.
+Les logos et emblèmes affichés sur cette page sont ceux de l'École Nationale Supérieure Polytechnique de Yaoundé, de la Chaire UNESCO ACCES-TIC, du Programme Supérieur de Spécialisation en Finances Publiques, de l'Université de Garoua, de l'IAI-Cameroun et de la Fédération camerounaise de karaté, ainsi que ceux du Ministère des Affaires sociales, du Projet Filets sociaux adaptatifs et d'inclusion économique, du Registre social unifié du Cameroun et de la Banque mondiale. Ils sont et demeurent la propriété protégée de ces institutions. Ils figurent ici pour indiquer le cadre de chaque cours. Leur présence ne vaut ni approbation des contenus ni licence d'utilisation. Toute reproduction en dehors de cette page requiert l'autorisation de l'institution concernée. Le logo MaletYon appartient à l'auteur.
 
 ### Licence
 
