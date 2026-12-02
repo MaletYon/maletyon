@@ -68,7 +68,7 @@ Formation des OPJ & APJ en investigation numérique et lutte contre la cybercrim
 |---|---|---|---|---|
 | Investigation Numérique & Lutte contre la Cybercriminalité | OPJ-APJ | Officiers et agents de police judiciaire | [cours-opj-apj](https://github.com/maletyon/cours-opj-apj) | [Se connecter](https://raw.githack.com/MaletYon/cours-opj-apj/main/ndap-sukulu/), accès réservé |
 
-### <img src="logos/minas_logo.png" alt="Logo du Ministère des Affaires sociales" height="48" align="absmiddle"> <img src="logos/pfsaie_logo.png" alt="Logo du Projet Filets sociaux adaptatifs et d'inclusion économique" height="48" align="absmiddle"> <img src="logos/resuc_logo.png" alt="Logo du Registre social unifié du Cameroun" height="48" align="absmiddle"> <img src="logos/banque_mondiale_logo.png" alt="Logo de la Banque mondiale" height="48" align="absmiddle"> Registre social unifié du Cameroun (RESUC)
+### <a href="http://www.minas.cm/fr/"><img src="logos/minas_logo.png" alt="Logo du Ministère des Affaires sociales" height="48" align="absmiddle"></a> <a href="https://www.pfs-aie.cm/"><img src="logos/pfsaie_logo.png" alt="Logo du Projet Filets sociaux adaptatifs et d'inclusion économique" height="48" align="absmiddle"></a> <a href="https://resuc.cm/"><img src="logos/resuc_logo.png" alt="Logo du Registre social unifié du Cameroun" height="48" align="absmiddle"></a> <a href="https://www.banquemondiale.org/fr/country/cameroon"><img src="logos/banque_mondiale_logo.png" alt="Logo de la Banque mondiale" height="48" align="absmiddle"></a> Registre social unifié du Cameroun (RESUC)
 
 Ateliers de sensibilisation des utilisateurs du SIG-RESUC en cybersécurité et protection des données personnelles, deux journées par atelier.
 
@@ -76,7 +76,7 @@ Ateliers de sensibilisation des utilisateurs du SIG-RESUC en cybersécurité et 
 |---|---|---|---|---|
 | Sécurité du SIG-RESUC et protection des données des ménages | RESUC | Utilisateurs du SIG-RESUC, parcours central ou régional | [ateliers-resuc](https://github.com/maletyon/ateliers-resuc) | [Se connecter](https://raw.githack.com/MaletYon/ateliers-resuc/main/ndap-sukulu/), accès réservé |
 
-### <img src="logos/fecakarate_logo.png" alt="Logo de la FECAKARATE" height="48" align="absmiddle"> Fédération camerounaise de karaté (FECAKARATE)
+### <a href="https://fecakarate.com/"><img src="logos/fecakarate_logo.png" alt="Logo de la FECAKARATE" height="48" align="absmiddle"></a> Fédération camerounaise de karaté (FECAKARATE)
 
 Formation continue des responsables fédéraux, du club au Bureau exécutif, en dix-sept modules. Chaque responsable repasse chaque trimestre les modules de sa fonction. Chaque rapport type de la Fédération est devenu un lab.
 
